@@ -1,0 +1,279 @@
+{
+  "fetchedAt": "2026-12-30T23:28:43.163Z",
+  "sourceName": "Dirección Meteorológica de Chile (vía Boostr)",
+  "sourceUrl": "https://api.boostr.cl/weather.json",
+  "data": [
+    {
+      "code": "SCIE",
+      "city": "Concepción",
+      "updated_at": "20:00:00",
+      "temperature": 23,
+      "condition": "Despejado",
+      "humidity": 50
+    },
+    {
+      "code": "SCON",
+      "city": "Quellón",
+      "updated_at": "20:00:00",
+      "temperature": 15,
+      "condition": "Despejado",
+      "humidity": 77
+    },
+    {
+      "code": "SCCH",
+      "city": "Chillán",
+      "updated_at": "20:00:00",
+      "temperature": 26,
+      "condition": "Despejado",
+      "humidity": 34
+    },
+    {
+      "code": "SCJO",
+      "city": "Osorno",
+      "updated_at": "19:00:00",
+      "temperature": 19,
+      "condition": "Despejado",
+      "humidity": 43
+    },
+    {
+      "code": "SCRM",
+      "city": "Antártica",
+      "updated_at": "20:10:00",
+      "temperature": 0,
+      "condition": "Cubierto y nevadas",
+      "humidity": 93
+    },
+    {
+      "code": "SCAT",
+      "city": "Caldera",
+      "updated_at": "20:00:00",
+      "temperature": 22,
+      "condition": "Escasa nubosidad",
+      "humidity": 73
+    },
+    {
+      "code": "SCEL",
+      "city": "Santiago Poniente",
+      "updated_at": "20:00:00",
+      "temperature": 31,
+      "condition": "Despejado",
+      "humidity": 22
+    },
+    {
+      "code": "SCDA",
+      "city": "Iquique",
+      "updated_at": "20:00:00",
+      "temperature": 26,
+      "condition": "Nublado",
+      "humidity": 79
+    },
+    {
+      "code": "SCHR",
+      "city": "Cochrane",
+      "updated_at": "20:00:00",
+      "temperature": 15,
+      "condition": "Despejado",
+      "humidity": 55
+    },
+    {
+      "code": "SCIC",
+      "city": "Curicó",
+      "updated_at": "20:00:00",
+      "temperature": 28,
+      "condition": "Despejado",
+      "humidity": 30
+    },
+    {
+      "code": "SCSE",
+      "city": "La Serena/Coquimbo",
+      "updated_at": "20:00:00",
+      "temperature": 21,
+      "condition": "Escasa nubosidad",
+      "humidity": 73
+    },
+    {
+      "code": "SCIP",
+      "city": "Isla de Pascua",
+      "updated_at": "18:00:00",
+      "temperature": 22,
+      "condition": "Cubierto y lluvia",
+      "humidity": 100
+    },
+    {
+      "code": "SCTE",
+      "city": "Puerto Montt",
+      "updated_at": "20:00:00",
+      "temperature": 16,
+      "condition": "Despejado",
+      "humidity": 55
+    },
+    {
+      "code": "SCAR",
+      "city": "Arica",
+      "updated_at": "20:00:00",
+      "temperature": 26,
+      "condition": "Nublado",
+      "humidity": 79
+    },
+    {
+      "code": "SCTN",
+      "city": "Chaitén",
+      "updated_at": "20:00:00",
+      "temperature": 15,
+      "condition": "Despejado",
+      "humidity": 77
+    },
+    {
+      "code": "SCMK",
+      "city": "Melinka",
+      "updated_at": "20:00:00",
+      "temperature": 17,
+      "condition": "Despejado",
+      "humidity": 55
+    },
+    {
+      "code": "SCQN",
+      "city": "Santiago Centro",
+      "updated_at": "20:10:00",
+      "temperature": 30.9,
+      "condition": "Despejado",
+      "humidity": 23
+    },
+    {
+      "code": "SCCY",
+      "city": "Coyhaique",
+      "updated_at": "20:00:00",
+      "temperature": 15,
+      "condition": "Nublado",
+      "humidity": 59
+    },
+    {
+      "code": "SCCF",
+      "city": "Calama",
+      "updated_at": "20:00:00",
+      "temperature": 24,
+      "condition": "Despejado",
+      "humidity": 18
+    },
+    {
+      "code": "SCQP",
+      "city": "Temuco",
+      "updated_at": "20:00:00",
+      "temperature": 22,
+      "condition": "Despejado",
+      "humidity": 43
+    },
+    {
+      "code": "SCBA",
+      "city": "Balmaceda",
+      "updated_at": "19:59:00",
+      "temperature": 14,
+      "condition": "Despejado",
+      "humidity": 59
+    },
+    {
+      "code": "SCCI",
+      "city": "Punta Arenas",
+      "updated_at": "20:00:00",
+      "temperature": 13,
+      "condition": "Nublado",
+      "humidity": 62
+    },
+    {
+      "code": "SCFA",
+      "city": "Antofagasta",
+      "updated_at": "20:00:00",
+      "temperature": 24,
+      "condition": "Nubosidad parcial",
+      "humidity": 83
+    },
+    {
+      "code": "SCVM",
+      "city": "Viña del Mar/Valparaíso",
+      "updated_at": "20:00:00",
+      "temperature": 22,
+      "condition": "Despejado",
+      "humidity": 53
+    },
+    {
+      "code": "SCSN",
+      "city": "San Antonio/Cartagena",
+      "updated_at": "20:00:00",
+      "temperature": 21,
+      "condition": "Despejado",
+      "humidity": 53
+    },
+    {
+      "code": "SCVD",
+      "city": "Valdivia",
+      "updated_at": "20:00:00",
+      "temperature": 20,
+      "condition": "Despejado",
+      "humidity": 49
+    },
+    {
+      "code": "SCFT",
+      "city": "Futaleufú",
+      "updated_at": "03:00:00",
+      "temperature": 9,
+      "condition": "Despejado",
+      "humidity": 81
+    },
+    {
+      "code": "SCRG",
+      "city": "Rancagua",
+      "updated_at": "20:00:00",
+      "temperature": 30,
+      "condition": "Despejado",
+      "humidity": 27
+    },
+    {
+      "code": "SCNT",
+      "city": "Puerto Natales",
+      "updated_at": "19:00:00",
+      "temperature": 15,
+      "condition": "Nublado y chubascos",
+      "humidity": 59
+    },
+    {
+      "code": "SCGE",
+      "city": "Loas Angeles",
+      "updated_at": "19:00:00",
+      "temperature": 26,
+      "condition": "Despejado",
+      "humidity": 28
+    },
+    {
+      "code": "SCGZ",
+      "city": "Puerto Williams",
+      "updated_at": "20:00:00",
+      "temperature": 11,
+      "condition": "Despejado",
+      "humidity": 54
+    },
+    {
+      "code": "SCFM",
+      "city": "Porvenir",
+      "updated_at": "18:00:00",
+      "temperature": 14,
+      "condition": "Nublado",
+      "humidity": 55
+    },
+    {
+      "code": "SCCC",
+      "city": "Chile Chico",
+      "updated_at": "17:00:00",
+      "temperature": 19,
+      "condition": "Nublado",
+      "humidity": 32
+    },
+    {
+      "code": "SCIR",
+      "city": "Juan Fernández",
+      "updated_at": "17:00:00",
+      "temperature": 19,
+      "condition": "Nubosidad parcial",
+      "humidity": 60
+    }
+  ]
+}

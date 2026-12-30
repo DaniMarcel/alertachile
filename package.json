@@ -1,0 +1,27 @@
+{
+  "name": "alertachile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monitor Ciudadano de Chile en Vivo: Sismos CSN/USGS, Feriados Chile 2027, Calidad del Aire por Comuna y Clima Oficial DMC.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "snapshot:update": "node scripts/update-snapshots.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  }
+}

@@ -1,0 +1,46 @@
+.slot {
+  width: 100%;
+  margin-block: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface-alt);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+  padding: 0.25rem 0 0.15rem;
+}
+
+.belowAnswer {
+  min-height: 118px;
+}
+
+.inContent {
+  min-height: 298px;
+}
+
+.sidebar {
+  min-height: 268px;
+}
+
+.preFooter {
+  min-height: 268px;
+}
+
+@media (min-width: 768px) {
+  .belowAnswer {
+    min-height: 108px;
+  }
+  .inContent {
+    min-height: 268px;
+  }
+}

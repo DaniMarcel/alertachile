@@ -1,0 +1,62 @@
+:root {
+  /* Editorial Civic Telemetry Palette */
+  --color-ink: #141a24;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #52627a;
+  --color-ground: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1f5f9;
+  --color-border: #dce3ec;
+  --color-border-strong: #c2cedc;
+
+  /* Civic & Seismic Semantic Accents */
+  --color-teal: #0e7490;
+  --color-teal-dark: #155e75;
+  --color-teal-soft: #ecfeff;
+  --color-teal-border: #a5f3fc;
+
+  --color-crimson: #c82333;
+  --color-crimson-dark: #9b1c26;
+  --color-crimson-soft: #fef2f2;
+  --color-crimson-border: #fecaca;
+
+  --color-amber: #b45309;
+  --color-amber-soft: #fffbeb;
+  --color-amber-border: #fde68a;
+
+  /* Official Chilean ICAP Air Quality Scale */
+  --aqi-bueno-fg: #14532d;
+  --aqi-bueno-bg: #dcfce7;
+  --aqi-bueno-border: #86efac;
+
+  --aqi-regular-fg: #713f12;
+  --aqi-regular-bg: #fef9c3;
+  --aqi-regular-border: #fde047;
+
+  --aqi-alerta-fg: #7c2d12;
+  --aqi-alerta-bg: #ffedd5;
+  --aqi-alerta-border: #fdba74;
+
+  --aqi-preemergencia-fg: #7f1d1d;
+  --aqi-preemergencia-bg: #fee2e2;
+  --aqi-preemergencia-border: #fca5a5;
+
+  --aqi-emergencia-fg: #581c87;
+  --aqi-emergencia-bg: #f3e8ff;
+  --aqi-emergencia-border: #d8b4fe;
+
+  /* Typography */
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --gutter: clamp(1rem, 3vw, 1.75rem);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  /* Elevation (restraint: crisp hairlines + subtle lifts) */
+  --shadow-xs: 0 1px 2px rgba(20, 26, 36, 0.05);
+  --shadow-sm: 0 2px 6px rgba(20, 26, 36, 0.07);
+}
